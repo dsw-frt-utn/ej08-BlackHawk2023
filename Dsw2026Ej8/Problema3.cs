@@ -4,7 +4,6 @@ using System.Text;
 
 namespace Dsw2026Ej8
 {
-
     internal class  Product
     {
         private long _code;
